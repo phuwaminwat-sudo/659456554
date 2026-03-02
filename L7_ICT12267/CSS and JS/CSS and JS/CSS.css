@@ -1,0 +1,43 @@
+.form-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .btn-lg {
+            padding: 12px 30px;
+        }
+
+        /* การตกแต่งปุ่ม Play และ Stop */
+        .video-controls {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .video-controls button {
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            font-size: 14px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin: 0 10px;
+            transition: background-color 0.3s;
+        }
+
+        .video-controls button:hover {
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .video-controls i {
+            margin-right: 5px;
+            font-size: 18px;
+        }
